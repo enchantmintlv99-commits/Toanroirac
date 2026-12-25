@@ -1,0 +1,2 @@
+# Optional production WSGI server. The local app uses Python standard library only.
+gunicorn>=22,<24
